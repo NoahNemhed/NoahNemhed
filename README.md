@@ -1,11 +1,11 @@
-## BITE
+## Bite
 
-I have spent the past 9 months building **BITE**, a fitness app that brings workout planning, logging, nutrition, progress and coaching together. I built the mobile app, Apple Watch companion, backend, internal admin console and marketing site as one connected product.
+I'm building **Bite**, the AI coach for your training and nutrition. Logging workouts and meals is free, and the coach turns what you log into the next change to make.
 
-[![BITE features page with two iPhones and an Apple Watch](assets/features-page.png)](https://www.bitefitness.app/features)
+I designed and built it on my own: the iPhone app, the Apple Watch and Wear OS apps, the Spring Boot backend, the website and the admin console.
 
-<p><a href="https://www.bitefitness.app/"><img src="assets/button-website.svg" alt="Explore the website" height="50"></a> <a href="https://apps.apple.com/app/id6770621331"><img src="assets/button-app-store.svg" alt="View on the App Store" height="50"></a> <a href="https://github.com/NoahNemhed/bite-case-study"><img src="assets/button-case-study.svg" alt="Read the case study" height="50"></a></p>
+<a href="https://github.com/NoahNemhed/bite-case-study"><img src="assets/hero.gif" width="100%" alt="The top of the Bite website: the brand film behind the title The AI coach for your training and nutrition"></a>
 
-The [case study](https://github.com/NoahNemhed/bite-case-study) shows product screens, interactive marketing demos, the admin console, high-level architecture and a conceptual data model. The application source remains private.
+[Read the case study](https://github.com/NoahNemhed/bite-case-study) · [bitefitness.app](https://www.bitefitness.app)
 
-**What I work with:** React Native, Expo, TypeScript, Java, Spring Boot, PostgreSQL and Next.js.
+**What I work with:** TypeScript, React Native and Expo · Java and Spring Boot · PostgreSQL · Next.js · Swift · Kotlin
